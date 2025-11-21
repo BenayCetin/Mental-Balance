@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+  <meta charset="UTF-8">
+  <title>Mental Balance – Små vaner. Stor forskel.</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Mental Balance er en enkel side om mental sundhed med fokus på små vaner, der gør en stor forskel.">
+
+  <!-- AL STYLING LIGGER HER -->
+  <style>
+    :root {
+      --brown-heading: #765f44;   /* overskrifter */
+      --brown-text: #6e5c47;      /* brødtekst, lidt lysere */
+      --bg-light-brown: #e1d7cd;  /* lys brun baggrund (mindre gul) */
+      --dark: #5a5c5b;
+    
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      font-size: 16px;
+    }
+
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.6;
+      background-color: var(--bg-light-brown); /* lys brun */
+      color: var(--brown-text);
+    }
+
+    .skip-link {
+      position: absolute;
+      left: -999px;
+      top: 0;
+      padding: 0.5rem 1rem;
+      background: #ffffff;
+      border: 2px solid var(--green-mid);
+      z-index: 1000;
+    }
+
+    .skip-link:focus {
+      left: 0.5rem;
+      top: 0.5rem;
+    }
+
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 1rem;
+    }
+
+    /* Header med brand + navigation */
+    .site-header {
+      background-color: #1f2933;
+      color: #ffffff;
+    }
+
+    .site-header .brand {
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      font-size: 0.9rem;
+    }
+
+    .header-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .nav-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .nav-list a {
+      display: inline-block;
+      padding: 0.35rem 0.9rem;
+      text-decoration: none;
+      border-radius: 999px;
+      background-color: #fefdf9;
+      color: #1f2933;
+      font-weight: 600;
+      font-size: 0.9rem;
+    }
+
+    .nav-list a[aria-current="page"] {
+      background-color: #bbf7d0;
+    }
+
+    .nav-list a:hover,
+    .nav-list a:focus-visible {
+      outline: 2px solid #bbf7d0;
+      outline-offset: 2px;
+    }
+
+    /* HERO med baggrundsbillede + tekst ovenpå (mindre zoomet) */
+    .hero {
+      position: relative;
+      min-height: 220px;
+      color: #ffffff;
+      display: flex;
+      align-items: center;
+      background-image:
+        linear-gradient(to bottom right, rgba(0,0,0,0.50), rgba(0,0,0,0.30)),
+        url("hero.jpg"); /* <--- DIT BILLEDE HER */
+      background-size:cover;        /* vis hele billedet = mindre zoomet */
+      background-repeat: no-repeat;    /* gentag ikke billedet */
+      background-position: center;     /* centrer billedet */
+      background-color: #1f2933;       /* mørk bagved, hvis der er “luft” rundt om */
+    }
+
+    .hero-inner {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 2.5rem 1rem 2.75rem;
+    }
+
+    .hero h1 {
+      margin: 0 0 0.3rem;
+      font-size: clamp(2rem, 4vw, 2.8rem);
+      color: #ffffff; /* hvid ovenpå billedet */
+    }
+
+    .tagline {
+      margin: 0 0 1rem;
+      font-style: italic;
+      font-size: 1.1rem;
+      color: var(--bg-light-brown); /* varm lys gul/beige */
+    }
+
+    .hero-text {
+      max-width: 480px;
+      font-size: 0.98rem;
+      margin-bottom: 0; /* ingen stor afstand når knapperne er væk */
+    }
+
+    /* Kort / sektioner */
+    .card {
+      background-color: #f9f3ec;
+      border-radius: 1rem;
+      padding: 1.1rem 1.25rem;
+      margin-top: 1.1rem;
+      box-shadow: 0 3px 10px rgba(15, 23, 42, 0.10);
+      border-left: 4px solid var(--green-mid);
+    }
+
+    h2 {
+      margin-top: 0;
+      color: var(--brown-heading);
+    }
+
+    h3 {
+      margin-top: 0;
+      color: var(--brown-heading);
+    }
+
+    .image-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.9rem;
+    }
+
+    .image-row > div {
+      flex: 1 1 160px;
+    }
+
+    .image-row figure {
+      flex: 1 1 160px;
+      margin: 0;
+    }
+
+    .image-row img {
+      width: 100%;
+      height: auto;
+      border-radius: 0.9rem;
+    }
+
+    .site-footer {
+      margin-top: 2.5rem;
+      padding: 1rem;
+      background-color: #1f2933;
+      color: #e5e7eb;
+      font-size: 0.9rem;
+      text-align: center;
+    }
+
+    @media (max-width: 640px) {
+      .header-bar {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Spring til indhold</a>
+
+  <header class="site-header">
+    <div class="container header-bar">
+      <div class="brand">MENTAL BALANCE</div>
+      <nav aria-label="Hovednavigation">
+        <ul class="nav-list">
+          <li><a aria-current="page" href="index.html">Forside</a></li>
+          <li><a href="tema.html">Råd &amp; viden</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO MED BILLEDE -->
+  <section class="hero">
+    <div class="hero-inner">
+      <h1>Mental Balance</h1>
+      <p class="tagline">Små vaner. Stor forskel.</p>
+      <p class="hero-text">
+        En rolig, enkel side om mental sundhed i hverdagen. Fokus er på små skridt – pauser,
+        søvn, bevægelse og nærvær – som kan gøre en forskel over tid.
+      </p>
+      <!-- ingen knapper her mere -->
+    </div>
+  </section>
+
+  <main id="main" class="container">
+
+    <!-- FOKUS-OMRÅDER -->
+    <section aria-labelledby="fokusomraader" class="card">
+      <h2 id="fokusomraader">Små vaner, der gør en forskel</h2>
+      <div class="image-row">
+        <div>
+          <h3>Pauser</h3>
+          <p>Korte, bevidste pauser i løbet af dagen kan give mere ro og fokus.</p>
+        </div>
+        <div>
+          <h3>Søvn</h3>
+          <p>En lidt mere stabil søvnrutine kan styrke både humør og energi.</p>
+        </div>
+        <div>
+          <h3>Bevægelse</h3>
+          <p>Blid bevægelse, som en gåtur eller lidt yoga, kan løsne kroppen og sindet.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- NATUR, RO OG BEVÆGELSE -->
+    <section aria-labelledby="galleri" class="card">
+      <h2 id="galleri">Natur, ro og bevægelse</h2>
+      <p>
+        Natur, ro og bevægelse hænger tæt sammen med mental sundhed. Når tempoet bliver højt,
+        kan det gøre en stor forskel at komme lidt væk fra skærme, bruge kroppen og være et sted,
+        hvor der er plads til at trække vejret.
+      </p>
+      <ul>
+        <li>Et roligt område i naturen kan give afstand til hverdagens tanker.</li>
+        <li>Blid bevægelse, som stræk eller yoga, kan hjælpe kroppen med at falde mere til ro.</li>
+        <li>At skifte omgivelser bare i kort tid kan gøre det lettere at mærke sig selv.</li>
+      </ul>
+      <div class="image-row">
+      </div>
+    </section>
+
+    <!-- AFSLUTNING -->
+    <section aria-labelledby="naeste-skridt" class="card">
+      <h2 id="naeste-skridt">Dit næste skridt</h2>
+      <p>
+        Du behøver ikke gøre alt på én gang. Vælg én ting, du vil prøve i dag – en pause,
+        en kort gåtur eller et roligt øjeblik uden skærm.
+      </p>
+      <p>
+        Hvis du vil dykke mere ned i emnet, kan du finde konkrete råd og refleksioner på siden
+        <strong>Råd &amp; viden</strong>.
+      </p>
+      <a class="button primary" href="tema.html">Gå til råd &amp; viden</a>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2025 Mental Balance 
+  </footer>
+</body>
+</html>

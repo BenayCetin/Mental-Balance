@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+  <meta charset="UTF-8">
+  <title>Mental Balance – Kontakt</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Kontakt Mental Balance, hvis du har spørgsmål eller brug for hjælp vedrørende mental sundhed.">
+
+  <style>
+    :root {
+      --brown-heading: #765f44;
+      --brown-text: #6e5c47;
+      --bg-light-brown: #e1d7cd;
+      --dark: #5a5c5b;
+    
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      font-size: 16px;
+    }
+
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.6;
+      background-color: var(--bg-light-brown);
+      color: var(--brown-text);
+    }
+
+    .skip-link {
+      position: absolute;
+      left: -999px;
+      top: 0;
+      padding: 0.5rem 1rem;
+      background: #ffffff;
+      border: 2px solid var(--green-mid);
+      z-index: 1000;
+    }
+
+    .skip-link:focus {
+      left: 0.5rem;
+      top: 0.5rem;
+    }
+
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 1rem;
+    }
+
+    /* Header med brand + navigation */
+    .site-header {
+      background-color: #1f2933;
+      color: #ffffff;
+    }
+
+    .site-header .brand {
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      font-size: 0.9rem;
+    }
+
+    .header-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .nav-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .nav-list a {
+      display: inline-block;
+      padding: 0.35rem 0.9rem;
+      text-decoration: none;
+      border-radius: 999px;
+      background-color: #fefdf9;
+      color: #1f2933;
+      font-weight: 600;
+      font-size: 0.9rem;
+    }
+
+    .nav-list a[aria-current="page"] {
+      background-color: #c2f0cf;
+    }
+
+    .nav-list a:hover,
+    .nav-list a:focus-visible {
+      outline: 2px solid #bbf7d0;
+      outline-offset: 2px;
+    }
+
+    /* Kort / sektioner */
+    .card {
+      background-color: #f9f3ecd1;
+      border-radius: 1rem;
+      padding: 1.1rem 1.25rem;
+      margin-top: 1.1rem;
+      box-shadow: 0 3px 10px rgba(15, 23, 42, 0.10);
+      border-left: 4px solid var(--green-mid);
+    }
+
+    h1, h2 {
+      margin-top: 0;
+      color: var(--brown-heading);
+    }
+
+    .contact-info p {
+      margin: 0.2rem 0;
+    }
+
+    /* Formular – tilgængelig og enkel */
+    .form-field {
+      margin-bottom: 0.9rem;
+    }
+
+    .form-field label {
+      display: block;
+      font-weight: 600;
+      margin-bottom: 0.25rem;
+    }
+
+    .form-field input,
+    .form-field textarea {
+      width: 100%;
+      padding: 0.55rem 0.65rem;
+      border-radius: 0.5rem;
+      border: 1px solid #444341;
+      font: inherit;
+      background-color: #f8f7f2c6;
+      color: var(--brown-text);
+    }
+
+    .form-field input:focus-visible,
+    .form-field textarea:focus-visible {
+      outline: 2px solid var(--green-mid);
+      outline-offset: 2px;
+      border-color: var(--green-mid);
+    }
+
+    .help-text {
+      font-size: 0.85rem;
+      color: var(--dark);
+      margin-top: 0.15rem;
+    }
+
+    .button {
+      display: inline-block;
+      padding: 0.65rem 1.3rem;
+      border-radius: 999px;
+      border: none;
+      cursor: pointer;
+      font-weight: 600;
+      text-decoration: none;
+      text-align: center;
+      font-size: 0.95rem;
+      background-color: var(--green-mid);
+      color: var(--brown-text);
+    }
+
+    .button:hover,
+    .button:focus-visible {
+      background-color: dark rgba(210, 105, 30, 0.221);
+    }
+
+    .site-footer {
+      margin-top: 2.5rem;
+      padding: 1rem;
+      background-color: #1f2933;
+      color: #e5e7eb;
+      font-size: 0.9rem;
+      text-align: center;
+    }
+
+    @media (max-width: 640px) {
+      .header-bar {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Spring til indhold</a>
+
+  <header class="site-header">
+    <div class="container header-bar">
+      <div class="brand">MENTAL BALANCE</div>
+      <nav aria-label="Hovednavigation">
+        <ul class="nav-list">
+          <li><a href="index.html">Forside</a></li>
+          <li><a href="tema.html">Råd &amp; viden</a></li>
+          <li><a aria-current="page" href="kontakt.html">Kontakt</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+
+    <!-- Kontakt-intro -->
+    <section class="card">
+      <h1>Kontakt</h1>
+      <p>
+        Har du spørgsmål eller brug for hjælp, er du velkommen til at kontakte os.
+        Vi bestræber os på at svare så hurtigt som muligt.
+      </p>
+    </section>
+
+    <!-- Kontaktinformationer -->
+    <section class="card contact-info" aria-labelledby="kontaktoplysninger">
+      <h2 id="kontaktoplysninger">Kontaktoplysninger</h2>
+      <p><strong>E-mail:</strong> kontakt@mental-balance.dk</p>
+      <p><strong>Telefon:</strong> +45 22 34 56 78</p>
+      <p><strong>Adresse:</strong> Lucernevej 10, 8900 Randers</p>
+    </section>
+
+    <!-- Tilgængelig kontaktformular -->
+    <section class="card" aria-labelledby="kontaktformular">
+      <h2 id="kontaktformular">Kontaktformular</h2>
+      <p>
+        Du kan også sende en besked via formularen herunder. Felter markeret med * skal udfyldes.
+      </p>
+
+      <form aria-label="Kontaktformular">
+        <div class="form-field">
+          <label for="navn">Navn *</label>
+          <input id="navn" name="navn" type="text" required autocomplete="name">
+        </div>
+
+        <div class="form-field">
+          <label for="email">E-mail *</label>
+          <input id="email" name="email" type="email" required autocomplete="email">
+          
+        </div>
+
+        <div class="form-field">
+          <label for="emne">Emne</label>
+          <input id="emne" name="emne" type="text">
+        </div>
+
+        <div class="form-field">
+          <label for="besked">Besked *</label>
+          <textarea id="besked" name="besked" rows="5" required></textarea>
+        </div>
+
+        <button class="button" type="submit">Send besked</button>
+      </form>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2025 Mental Balance 
+  </footer>
+</body>
+</html>

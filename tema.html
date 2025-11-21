@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+  <meta charset="UTF-8">
+  <title>Mental Balance – Råd &amp; viden</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Råd og viden om mental sundhed i hverdagen med fokus på pres, pauser, søvn, relationer og bevægelse.">
+
+  <style>
+    :root {
+      --brown-heading: #765f44;
+      --brown-text: #6e5c47;
+      --bg-light-brown: #e1d7cd;
+      --dark: #5a5c5b;
+      /* samme som index – var(--green-mid) bruges til card-kant */
+      
+    }
+
+    * { box-sizing: border-box; }
+
+    html { font-size: 16px; }
+
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.6;
+      background-color: var(--bg-light-brown);
+      color: var(--brown-text);
+    }
+
+    .skip-link {
+      position: absolute;
+      left: -999px;
+      top: 0;
+      padding: 0.5rem 1rem;
+      background: #ffffff;
+      border: 2px solid var(--green-mid);
+      z-index: 1000;
+    }
+
+    .skip-link:focus {
+      left: 0.5rem;
+      top: 0.5rem;
+    }
+
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 1rem;
+    }
+
+    .site-header {
+      background-color: #1f2933;
+      color: #ffffff;
+    }
+
+    .site-header .brand {
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      font-size: 0.9rem;
+    }
+
+    .header-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .nav-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .nav-list a {
+      display: inline-block;
+      padding: 0.35rem 0.9rem;
+      text-decoration: none;
+      border-radius: 999px;
+      background-color: #fefdf9;
+      color: #1f2933;
+      font-weight: 600;
+      font-size: 0.9rem;
+    }
+
+    .nav-list a[aria-current="page"] {
+      background-color: #bbf7d0;
+    }
+
+    .nav-list a:hover,
+    .nav-list a:focus-visible {
+      outline: 2px solid #bbf7d0;
+      outline-offset: 2px;
+    }
+
+    .card {
+      background-color: #f9f3ec;
+      border-radius: 1rem;
+      padding: 1.1rem 1.25rem;
+      margin-top: 1.1rem;
+      box-shadow: 0 3px 10px rgba(15, 23, 42, 0.10);
+      border-left: 4px solid var(--grey);
+    }
+
+    h1, h2, h3 {
+      color: var(--brown-heading);
+      margin-top: 0;
+    }
+
+    @media (max-width: 640px) {
+      .header-bar {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+
+    .site-footer {
+      margin-top: 2.5rem;
+      padding: 1rem;
+      background-color: #1f2933;
+      color: #e5e7eb;
+      font-size: 0.9rem;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Spring til indhold</a>
+
+  <header class="site-header">
+    <div class="container header-bar">
+      <div class="brand">MENTAL BALANCE</div>
+      <nav aria-label="Hovednavigation">
+        <ul class="nav-list">
+          <li><a href="index.html">Forside</a></li>
+          <li><a aria-current="page" href="tema.html">Råd &amp; viden</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+
+    <section class="card">
+      <h1>Råd &amp; viden om mental sundhed</h1>
+      <p>
+        Her samler vi fem områder, der ofte har betydning for mental sundhed i hverdagen:
+        hverdagens pres, pauser, søvn, relationer og bevægelse. Tanken er ikke perfektion,
+        men små justeringer, der kan gøre dagen lettere at være i.
+      </p>
+    </section>
+
+    <section class="card" aria-labelledby="pres">
+      <h2 id="pres">1. Hverdagens pres</h2>
+      <p>
+        Krav fra studie, arbejde, sociale medier og ens egne forventninger kan hurtigt blive
+        en belastning. Det er normalt at føle sig presset – men det er vigtigt at opdage det i tide.
+      </p>
+      <ul>
+        <li>Prioritér 2–3 vigtigste opgaver i stedet for en endeløs liste.</li>
+        <li>Øv dig i at sige “jeg når det ikke i dag” – også til dig selv.</li>
+        <li>Lav små pauser, før du når at blive helt udmattet.</li>
+      </ul>
+    </section>
+
+    <section class="card" aria-labelledby="pauser">
+      <h2 id="pauser">2. Pauser og ro</h2>
+      <p>
+        Pauser er ikke spild af tid – de er nødvendige for, at hjernen kan følge med.
+        Korte, bevidste pauser kan gøre det lettere at koncentrere sig og falde ned i tempo.
+      </p>
+      <ul>
+        <li>Tag 3–5 minutters pause uden skærm efter 25–30 minutters fokus.</li>
+        <li>Skift miljø: kig ud ad vinduet, stræk kroppen eller hent et glas vand.</li>
+        <li>Prøv en enkel vejrtrækningsøvelse: ind på 4 sekunder, hold 4, ud på 6.</li>
+      </ul>
+    </section>
+
+    <section class="card" aria-labelledby="soevn">
+      <h2 id="soevn">3. Søvn og skærmtid</h2>
+      <p>
+        Søvn har stor betydning for både humør og energi. Samtidig kan skærme og notifikationer
+        gøre det svært at falde til ro.
+      </p>
+      <ul>
+        <li>Vælg enkelte aftener, hvor du lægger skærmen lidt væk før sengetid.</li>
+        <li>Lad opladeren stå uden for soveværelset, hvis det er muligt.</li>
+        <li>Lav en rolig rutine, fx at rydde lidt op eller læse et par sider.</li>
+      </ul>
+    </section>
+
+    <section class="card" aria-labelledby="relationer">
+      <h2 id="relationer">4. Relationer og at række ud</h2>
+      <p>
+        Mental sundhed handler også om ikke at stå alene med det svære. Det kan føles sårbart
+        at sige noget højt – men det er ofte første skridt til at få det bedre.
+      </p>
+      <ul>
+        <li>Del en lille ting med en ven eller person, du stoler på.</li>
+        <li>Brug studievejledning, læge eller rådgivningstilbud, hvis det føles for meget.</li>
+        <li>Husk at det er et tegn på mod at bede om hjælp – ikke svaghed.</li>
+      </ul>
+    </section>
+
+    <section class="card" aria-labelledby="bevaegelse">
+      <h2 id="bevaegelse">5. Bevægelse, krop og mental ro</h2>
+      <p>
+        Kroppen og sindet hænger tæt sammen. Let bevægelse kan hjælpe med at mindske stress,
+        give mere ro i hovedet og skabe et lille pusterum fra hverdagens pres.
+      </p>
+      <ul>
+        <li>Gå en kort tur – også selvom det kun er rundt om blokken.</li>
+        <li>Lav enkle stræk eller yoga-øvelser i 5–10 minutter derhjemme.</li>
+        <li>Vælg bevægelse, der føles blid og overkommelig, frem for hård træning.</li>
+      </ul>
+    </section>
+
+    <section class="card" aria-labelledby="opsummering">
+      <h2 id="opsummering">Opsummering</h2>
+      <p>
+        Mental sundhed kan være svingende, og det er helt naturligt. Når du bliver bevidst om de områder, der påvirker dig mest, kan selv små justeringer i hverdagen skabe mærkbar forbedring over tid.
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2025 Mental Balance
+</html>
